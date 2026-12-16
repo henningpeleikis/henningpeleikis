@@ -22,7 +22,8 @@ Senior Research Consultant at Gallup and trusted advisor to senior HR and busine
 
 ## Toolbox
 
-- **AI:** LangGraph, LangChain, multi-agent workflows, RAG (Qdrant, ChromaDB), Ollama, Hugging Face Transformers, spaCy, YOLO11, Streamlit
+- **AI:** LangGraph, LangChain, multi-agent workflows, RAG (Qdrant, ChromaDB), tool calling, evaluation design, human-in-the-loop and guardrails, Ollama, Hugging Face Transformers, spaCy, YOLO11, Streamlit
+- **AI tools:** Claude Code, OpenAI Codex, Lovable, Langdock
 - **Data & analytics:** Python (pandas, scikit-learn, XGBoost), SQL, R, SPSS, statistics, time series, Tableau, Looker
 - **Big data:** Spark, Kafka, NiFi, MongoDB, PostgreSQL
-- **Consulting:** client advisory for senior HR and business leaders, account health, workshops, training and enablement
+- **Consulting:** client advisory for senior HR and business leaders, discovery and scoping, SaaS onboarding and HRIS integrations, account health, renewals and expansion, workshops, training and enablement
